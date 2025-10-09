@@ -1,0 +1,24 @@
+AIM: To Run Virtual Machines of Different Configurations
+
+PROCEDURE:
+1.Open Virtual Machine in desktop and open Eucalyptus web admin. Maximise and open the I understand the risk option and press Add Exception then click Confirm Security Exception.
+
+2. Type in any mail id, enter old password as ‘admin’, new password: ‘admin1’ and type again: ’admin1’.
+	
+3. Click Accounts, create a new account and enter Account name as ‘bhuvan’, admin password as ‘admin1’, type again
+
+4. Open Eucalyptus User Console and login.
+ 5. Create new instance, select image, click Select Type.
+
+
+6. Click Next: Select Type and select 1 as number of instances and give instance name as ‘bhuvan’.
+
+7. Click Next: Select security, create new key pair with the name ‘key1’.
+
+
+
+
+8. Create new security group with name ‘group1’. Give any description and click Create group. Click Launch Instance(s).
+
+9. Once status is running, it is complete.
+

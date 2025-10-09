@@ -1,0 +1,33 @@
+# (1) create folder and enter
+mkdir myvolapp
+cd myvolapp
+
+# (2) rename Dockerfile.txt if needed
+ren Dockerfile.txt Dockerfile
+
+# (3) Build image
+docker build -t myvolapp .
+
+# (4) Run container with volume and named container
+docker run -d -p 5006:5006 --name myvolcontainer -v mydata:/data myvolapp
+
+# (5) Check volumes
+docker volume ls
+
+# (6) Use alpine to read a file inside the volume (temporary container)
+docker run --rm -it -v mydata:/data alpine cat /data/log.txt
+
+# (7) List containers
+docker ps
+
+# (8) Stop the running container (by id or name)
+docker stop myvolcontainer
+# (example in sheet used an id like d91cf5dac36a; that works too)
+
+docker run -d -p 5006:5006 -v mydata:/data myvolapp
+
+# (9) Remove the stopped container
+docker rm myvolcontainer
+
+# (10) Re-run if needed (again include --name if you want a stable name)
+docker run -d --name myvolcontainer -p 5006:5006 -v mydata:/data myvolapp

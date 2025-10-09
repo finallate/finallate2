@@ -1,0 +1,35 @@
+# (1) Verify Docker installed
+docker --version
+docker info
+
+# (2) Check installation quickly
+docker create hello-world
+docker run hello-world
+
+# (3) List images / containers
+docker image ls
+docker container ls -a     # same as: docker ps -a
+
+# (4) Create a demo container (so you have something to rename / update)
+# use a simple sleep so it stays running (example uses busybox)
+docker run -d --name demo_busybox busybox sleep 3600
+
+# (5) Rename the container (docker rename is the correct command)
+docker rename demo_busybox neews
+
+# (6) Update memory for the container named 'neews' (container must exist)
+docker update --memory 512m --memory-swap 1g neews
+
+# (7) Stop/start as needed
+docker stop neews
+docker start neews
+
+# (8) Start attached / interactive if it was created to accept interactive input
+# (Better: create an interactive jshell container directly)
+docker run --rm -it --name jshell openjdk:11 jshell        # starts jshell interactively
+docker run -it openjdk
+# OR if you prefer to attach to an existing (stopped) container:
+docker start -i neews    # only works usefully if 'neews' was created to accept interactive I/O
+
+# (9) Final check
+docker ps -a

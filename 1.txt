@@ -1,0 +1,164 @@
+PROCEDURE:
+Creating a Calculator Webservice.
+1.Create a new project in NetBeans
+
+ 
+
+2.Select Java web, Choose web application, Click next. 
+
+ 
+
+
+
+
+
+
+
+
+
+	
+3.Assign a name for your project, Click next.
+ 
+
+4. In the server and settings, ensure that the server name is set to GlassFish Server and the Java EE version is Java EE 7 Web.
+
+ 
+
+5.Right click the service project, Select->new->web service, Enter the web service name, Assign the package name, Click finish.
+
+
+ 
+
+ 
+6.Expand the webservice folder, right click on the service you have created and select add operation. 
+ 
+7.Give name of the operations as add, Choose the return type as Integer(int).
+ 
+
+
+8.Click on the add button, enter the parameters, choose the datatype as Integer, click ok.
+ 
+9.Similarly create for Subtraction, Multiplication, Division operations, Add the parameters and change the datatype.
+ 
+ 
+
+
+
+10.In web method code, change return ‘0’ as return a+b and follow the same procedure for other operations.
+ 
+11.Right click on the service project, click clean and build and also deploy it.
+ 
+12.Right click the web service page ,give Test web service.
+ 
+
+
+ 
+ 
+Creating a Client Application.
+1.Create a new project in NetBeans.
+ 
+
+2. Select Java web, Choose web application, Click next.
+ 
+3. Assign a name for your project, Click next.
+
+ 
+4.Right click the client project, select new web service from the client(If webservice is not listed, click other, choose web services from the category, then choose web service client from file type, click next).
+5.Next browse for the project you have created and choose the web service that you have created in the service side, click ok and then click finish.
+ 
+6.Right click the project, Clean and build it.
+7.Expand the client project, choose web pages, right click and select JSP.
+ 
+8.Assign a name for your JSP file and click finish.
+ 
+9.Delete the content within the body tag in JSP file.
+ 
+
+
+
+
+10. Expand the Web Service References, drag and drop the arithmetic operation interfaces inside the <body> tag, change the values of the parameters, then right-click the JSP file and select Run.
+ 
+ 
+PROCEDURE:
+Creating a Calculator Webservice.
+1.Create a new project in NetBeans
+
+ 
+
+2.Select Java web, Choose web application, Click next. 
+
+ 
+
+
+
+
+
+
+
+
+
+	
+3.Assign a name for your project, Click next.
+ 
+
+4. In the server and settings, ensure that the server name is set to GlassFish Server and the Java EE version is Java EE 7 Web.
+
+ 
+
+5.Right click the service project, Select->new->web service, Enter the web service name, Assign the package name, Click finish.
+
+
+ 
+
+ 
+6.Expand the webservice folder, right click on the service you have created and select add operation. 
+ 
+7.Give name of the operations as add, Choose the return type as Integer(int).
+ 
+
+
+8.Click on the add button, enter the parameters, choose the datatype as Integer, click ok.
+ 
+9.Similarly create for Subtraction, Multiplication, Division operations, Add the parameters and change the datatype.
+ 
+ 
+
+
+
+10.In web method code, change return ‘0’ as return a+b and follow the same procedure for other operations.
+ 
+11.Right click on the service project, click clean and build and also deploy it.
+ 
+12.Right click the web service page ,give Test web service.
+ 
+
+
+ 
+ 
+Creating a Client Application.
+1.Create a new project in NetBeans.
+ 
+
+2. Select Java web, Choose web application, Click next.
+ 
+3. Assign a name for your project, Click next.
+
+ 
+4.Right click the client project, select new web service from the client(If webservice is not listed, click other, choose web services from the category, then choose web service client from file type, click next).
+5.Next browse for the project you have created and choose the web service that you have created in the service side, click ok and then click finish.
+ 
+6.Right click the project, Clean and build it.
+7.Expand the client project, choose web pages, right click and select JSP.
+ 
+8.Assign a name for your JSP file and click finish.
+ 
+9.Delete the content within the body tag in JSP file.
+ 
+
+
+
+
+10. Expand the Web Service References, drag and drop the arithmetic operation interfaces inside the <body> tag, change the values of the parameters, then right-click the JSP file and select Run.
+ 
+ 

@@ -1,0 +1,25 @@
+AIM: To install a C compiler in the virtual machine and execute a sample program.
+
+
+PROCEDURE:
+1.	Open the VMWare Workstation and install Ubuntu OS using the AMD64 iso file.
+
+
+ 
+ 
+2.	Open the terminal in Ubuntu OS and install the C compiler using the command sudo apt install build-essential with the password 123456.
+
+3.	Create a sample C program using the command gedit.
+
+ 
+ 
+
+
+4.	Compile the C program using the command gcc.
+5.	Run the program using the command ./a.out.
+
+
+
+
+
+

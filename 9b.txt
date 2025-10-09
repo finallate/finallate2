@@ -1,0 +1,52 @@
+# (1) create folder and enter
+mkdir myapp
+cd myapp
+
+# (2) create app.py (manual) with: print("hello, this is docker container")
+
+# (3) If you saved Dockerfile as Dockerfile.txt in Notepad, rename it (Windows)
+ren Dockerfile.txt Dockerfile          # Windows CMD
+# or on PowerShell / WSL:
+# mv Dockerfile.txt Dockerfile
+
+FROM python:3.9-slim  //official python runtime as parent image 
+WORKDIR /app   //Set the working directory inside the container 
+COPY . /app  //copy the current directory contents into the container 
+RUN pip install --no-cache-dir -r requirements.txt || true //install dependencies(if you have the requirements text)
+
+# (4) Build the image
+docker build -t mypythonapp .
+
+# (5) Verify image exists
+docker image ls
+
+# (6) Run the container (first run: it will run and exit if app prints once)
+docker run --name mycontainer mypythonapp
+
+# (7) If you modify app.py to run continuously, rebuild:
+docker build -t mypythonapp .
+
+# (8) Run with a different container name if first exists:
+docker run --name mycontainer1 mypythonapp
+
+# (9) Stop by name (use whatever name you actually created)
+docker stop mycontainer1
+
+# (10) If you need to remove:
+docker rm mycontainer1
+
+docker ps -a
+
+
+
+#modify the app.py code
+import time
+while True:
+	print("hello, still running in docker..")
+time.sleep(5)
+
+# rebuild 
+docker build -t mypythonapp
+docker run --name mycontainer1
+
+docker stop mycontainer1

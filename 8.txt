@@ -1,0 +1,71 @@
+AIM
+
+To install Google App Engine and create a Hello World app and other simple web applications using Python/Java.
+
+
+PROCEDURE
+1.	Install Google App Engine Launcher. Prerequisite: python 2.5. Select Local Disk (C:)-
+>Program Files(x86), select Google.
+
+
+2.	Open Google App Launcher and select Edit-> preferences.
+
+
+
+
+Roll No: 2127220801056	Page no
+ 
+3.	Give the python path as C:\Python25\python.exe and App Engine SDK path as C:\Program Files(x86)\Google\google_appengine.
+4.	Click ok.
+
+5.	Go to file-> Create New Application.
+
+
+6.	Give the Application Name as engineapp1 and parent directory name as GAE. (Parent directory folder to be created in Desktop, if not already exists) and click Create.
+
+
+7.	The following files will be generated inside the engineapp folder.
+
+Page no:
+ 
+ 
+
+8.	Open the main.py file in any application (eg Notepad).
+
+
+9.	Open the index.yaml file using any suitable application (eg Notepad).
+
+
+10.	Open the app.yaml file using any suitable application (eg Notepad).
+
+
+
+
+
+
+
+
+Page no:
+ 
+ 
+
+11.	Select the engineapp and run.
+
+
+12.	Click the browse button
+
+13.	Click logs.
+ 
+Page no:
+ 
+14.	Hello world will be displayed in the browser using the localhost:8081.
+
+
+
+
+
+
+
+
+
+

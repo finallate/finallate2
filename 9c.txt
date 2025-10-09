@@ -1,0 +1,41 @@
+# (1) create folder and enter
+mkdir myflaskapp
+cd myflaskapp
+
+# (2) create app.py and requirements.txt (requirements.txt should contain: flask)
+
+from flask import Flask
+app = Flask(__name__)
+@app.route("/")
+def home():
+	return "Hello from flask inside docker"
+if __name__ == "__main__":
+	app.run(host="0.0.0.0",port = 5000)
+
+FROM python:3.9-slim 
+WORKDIR  /app 
+COPY requirements.txt . 
+RUN pip install -r requirements.txt 
+COPY .  . 
+EXPOSE 5000 
+CMD ["python",  "app.py"]
+
+
+# (3) If Notepad created Dockerfile.txt, rename:
+ren Dockerfile.txt Dockerfile
+
+# (4) Build the image
+docker build -t myflaskapp . (pythonapp)
+
+docker run -d -p 5000:5000 --name myflaskcontainer mypythonap
+
+# (5) Run the container with name and port mapping
+docker run -d --name myflaskcontainer -p 5000:5000 myflaskapp
+
+docker run -d -p 5005:5005 mypython app
+
+# (6) To stop:
+docker stop myflaskcontainer
+
+# (7) To remove:
+docker rm myflaskcontainer

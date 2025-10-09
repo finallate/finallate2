@@ -1,0 +1,44 @@
+AIM: To attach an extra block of storage volume to the VM.
+
+
+PROCEDURE:
+1.	Go to Applications on the top left corner , and open the command prompt .
+
+2.	Enter the following commands to ensure authenticity and add the IP address to the list of hosts
+a.	su root ( password : 123456 )
+b.	chmod 600 key1.pem
+c.	ssh –i key1.pem cloud-user@<ip address>
+d.	lsblk to see all the allocated space
+
+3.	Go to the Eucalyptus web console and select Storage and click volume on top right menu.
+ 
+ 
+
+
+4.	Enter a name for the volume , and set the size as 1 gb and click create volume to create a new volume on the instance.
+
+
+
+5.	Wait for the created volume to change into running state. Now the new volume has been created.
+
+
+
+6.	Select the volume. Click “More Actions”.
+ 
+ 
+
+
+7.	Click attach to instance. And enter the instance previously created. And give Attach.
+
+
+
+8.	Now , the volume created will be attached , and go into the “In use” state.
+
+ 
+9.	Go back to the terminal , and type lsblk. The newly created Volume will appear in the list of attached volumes.
+
+
+
+
+
+
